@@ -19,7 +19,7 @@ namespace Todo.View
         private string _currentPhotoPath;
         private BitmapImage _userPhoto;
 
-        public BitmapImage UserPhoto // Свойство для хранения фото пользователя
+        public BitmapImage UserPhoto 
         {
             get { return _userPhoto; }
             private set { _userPhoto = value; }
